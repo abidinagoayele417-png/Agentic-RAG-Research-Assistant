@@ -1,0 +1,39 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Research data and local databases
+data/
+database/
+documents/
+research/
+*.db
+*.sqlite
+*.sqlite3/
+chroma_db/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Exclude duplicate and unrelated notebooks
+src/src/
+tests/api.ipynb
